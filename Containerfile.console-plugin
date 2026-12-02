@@ -91,7 +91,7 @@ RUN if [ -f /cachi2/output/cachi2.env ]; then \
 # Stage 3: Runtime image
 # Use the RHEL9 PQC variant of ubi-minimal, which ships with the system-wide
 # crypto policy set to DEFAULT:PQ (CONNLINK-1566).
-FROM registry.redhat.io/ubi9/ubi-minimal-pqc:latest AS runner
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc:latest@sha256:96833aa91862c13fe3a2df8c09c6321d5e71619bff1179ee1d71251174188c4a AS runner
 
 # plugin-server is built with CGO_ENABLED=1 and dlopens libcrypto at runtime for
 # the certified crypto module; ubi-minimal already ships openssl-libs, so no
