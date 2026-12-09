@@ -57,7 +57,7 @@ RUN test -f /usr/share/nginx/html/plugin-manifest.json && \
     test -d /usr/share/nginx/html/locales && \
     echo "All required files are present."
 
-FROM registry.redhat.io/ubi9/nginx-126:latest AS runner
+FROM registry.redhat.io/ubi9/nginx-126@sha256:64d15703c6b7929fc2c46f25cb98b27f47b17daccd769ef784a729e142567952 AS runner
 
 COPY --from=builder /usr/share/nginx/html/ /usr/share/nginx/html/
 COPY --from=builder licenses/LICENSE /licenses/LICENSE
