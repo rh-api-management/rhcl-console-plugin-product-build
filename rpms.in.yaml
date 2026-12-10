@@ -5,8 +5,6 @@ contentOrigin:
 context:
   image: registry.redhat.io/ubi9/ubi:latest
 packages:
-  - jq
-  - skopeo
   - npm
   - nginx
   - nginx-core
