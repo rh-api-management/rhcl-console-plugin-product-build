@@ -79,7 +79,7 @@ COPY --from=builder licenses/LICENSE /licenses/LICENSE
 USER root
 RUN update-crypto-policies --set DEFAULT:PQ
 
-LABEL version="0.6.2" \
+LABEL version="0.6.4" \
       com.redhat.component="rhcl-console-plugin-container" \
       name="rhcl-1/rhcl-console-plugin-rhel9" \
       cpe="cpe:/a:redhat:connectivity_link:1.5::el9" \
